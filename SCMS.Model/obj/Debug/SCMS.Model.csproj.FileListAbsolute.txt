@@ -57,3 +57,15 @@ C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Model\bi
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Model\obj\Debug\SCMS.Model.csprojResolveAssemblyReference.cache
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Model\obj\Debug\SCMS.Model.dll
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Model\obj\Debug\SCMS.Model.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\SCMS.Model.dll.config
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\SCMS.Model.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\SCMS.Model.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\EntityFramework.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\SCMS.Resource.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\SCMS.Resource.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\bin\Debug\EntityFramework.xml
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\obj\Debug\SCMS.Model.csproj.AssemblyReference.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\obj\Debug\SCMS.Model.csproj.CoreCompileInputs.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\obj\Debug\SCMS.Model.csproj.Up2Date
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\obj\Debug\SCMS.Model.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Model\obj\Debug\SCMS.Model.pdb

@@ -1,15 +1,11 @@
-﻿using System;
+﻿using SCMS.CoreBusinessLogic.Web;
+using SCMS.Model;
+using SCMS.Resource;
+using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Linq;
+using System.ComponentModel.DataAnnotations;
 using System.Web;
 using System.Web.Mvc;
-using FluentValidation.Attributes;
-using SCMS.CoreBusinessLogic.Web;
-using SCMS.Model;
-using SCMS.UI.Areas.Admin.Validators.SystemUser;
-using System.ComponentModel.DataAnnotations;
-using SCMS.Resource;
 
 namespace SCMS.UI.Areas.Admin.Models.SystemUser
 {
@@ -18,9 +14,9 @@ namespace SCMS.UI.Areas.Admin.Models.SystemUser
     {
         public SystemUserModel()
         {
-            AvailableRoles=new List<SelectListItem>();
-            AvailableCountrySubOffices=new List<SelectListItem>();
-            AvailableDesignation=new List<SelectListItem>();
+            AvailableRoles = new List<SelectListItem>();
+            AvailableCountrySubOffices = new List<SelectListItem>();
+            AvailableDesignation = new List<SelectListItem>();
         }
 
         public Guid Id { get; set; }
@@ -44,7 +40,7 @@ namespace SCMS.UI.Areas.Admin.Models.SystemUser
 
         [Required]
         public string Password { get; set; }
-        [Compare("Password", ErrorMessageResourceType = typeof(Resources), ErrorMessageResourceName = "Global_String_PasswordMismatch")]
+        [System.ComponentModel.DataAnnotations.Compare("Password", ErrorMessageResourceType = typeof(Resources), ErrorMessageResourceName = "Global_String_PasswordMismatch")]
         public string ConfirmPassword { get; set; }
 
         public DateTime Created { get; set; }
@@ -89,9 +85,9 @@ namespace SCMS.UI.Areas.Admin.Models.SystemUser
         public static Staff ToEntity(this SystemUserModel model, Model.Staff staff)
         {
             staff = staff ?? new Staff
-                                 {
-                                     Id = Guid.NewGuid()
-                                 };
+            {
+                Id = Guid.NewGuid()
+            };
             staff.DesignationId = model.SelectedDesignationId;
             staff.CountrySubOfficeId = model.SelectedCountrySubOfficeId;
             if (model.FinanceLimitId.HasValue)
@@ -102,9 +98,9 @@ namespace SCMS.UI.Areas.Admin.Models.SystemUser
         public static Model.Person ToEntity(this SystemUserModel model, Model.Person person)
         {
             person = person ?? new Person
-                                   {
-                                       Id = Guid.NewGuid()
-                                   };
+            {
+                Id = Guid.NewGuid()
+            };
             if (model.Email != null)
                 person.OfficialEmail = model.Email;
             person.FirstName = model.FirstName;
@@ -114,7 +110,7 @@ namespace SCMS.UI.Areas.Admin.Models.SystemUser
             return person;
         }
 
-        public static Model.SystemUser ToEntity(this SystemUserModel model, Model.SystemUser systemUser=null)
+        public static Model.SystemUser ToEntity(this SystemUserModel model, Model.SystemUser systemUser = null)
         {
             var user = systemUser ?? new Model.SystemUser()
             {
@@ -124,34 +120,34 @@ namespace SCMS.UI.Areas.Admin.Models.SystemUser
             };
             user.Active = model.Active;
             user.Locked = model.Locked;
-            
+
             return user;
         }
 
         public static SystemUserModel ToModel(this Model.SystemUser systemUser)
         {
             return new SystemUserModel
-                       {
-                           Id = systemUser.Id,
-                           Active = systemUser.Active,
-                           Created = systemUser.Created,
-                           Email = systemUser.Staff != null ? systemUser.Staff.Person.OfficialEmail : "",
-                           FirstName = systemUser.Staff != null ? systemUser.Staff.Person.FirstName: "",
-                           LastIpAddress = systemUser.LastIpAddress,
-                           LastLoginDate = systemUser.LastLoginDate,
-                           OtherNames = systemUser.Staff != null ? systemUser.Staff.Person.OtherNames: "",
-                           Locked = systemUser.Locked,
-                           Modified = systemUser.Modified,
-                           UserLoginCount = systemUser.UserLoginCount,
-                           SelectedCountrySubOfficeId = systemUser.Staff != null ? systemUser.Staff.CountrySubOfficeId: null,
-                           SelectedDesignationId = systemUser.Staff != null ? systemUser.Staff.DesignationId : Guid.Empty,
-                           OfficialPhone = systemUser.Staff != null ? systemUser.Staff.Person.OfficialPhone :"",
-                           IdNumber = systemUser.Staff != null ? systemUser.Staff.Person.IDNo : "",
-                           PhotoLocation = systemUser.Staff != null ? systemUser.Staff.Person.PhotoLocation : "",
-                           PersonSignatureImageId = systemUser.Staff != null && systemUser.Staff.Person.SignatureImage != null ? (Guid?)systemUser.Staff.Person.Id : null,
-                           FinanceLimitId = systemUser.Staff.FinanceLimitId,
-                           Available = systemUser.IsAvailable                          
-                       };
+            {
+                Id = systemUser.Id,
+                Active = systemUser.Active,
+                Created = systemUser.Created,
+                Email = systemUser.Staff != null ? systemUser.Staff.Person.OfficialEmail : "",
+                FirstName = systemUser.Staff != null ? systemUser.Staff.Person.FirstName : "",
+                LastIpAddress = systemUser.LastIpAddress,
+                LastLoginDate = systemUser.LastLoginDate,
+                OtherNames = systemUser.Staff != null ? systemUser.Staff.Person.OtherNames : "",
+                Locked = systemUser.Locked,
+                Modified = systemUser.Modified,
+                UserLoginCount = systemUser.UserLoginCount,
+                SelectedCountrySubOfficeId = systemUser.Staff != null ? systemUser.Staff.CountrySubOfficeId : null,
+                SelectedDesignationId = systemUser.Staff != null ? systemUser.Staff.DesignationId : Guid.Empty,
+                OfficialPhone = systemUser.Staff != null ? systemUser.Staff.Person.OfficialPhone : "",
+                IdNumber = systemUser.Staff != null ? systemUser.Staff.Person.IDNo : "",
+                PhotoLocation = systemUser.Staff != null ? systemUser.Staff.Person.PhotoLocation : "",
+                PersonSignatureImageId = systemUser.Staff != null && systemUser.Staff.Person.SignatureImage != null ? (Guid?)systemUser.Staff.Person.Id : null,
+                FinanceLimitId = systemUser.Staff.FinanceLimitId,
+                Available = systemUser.IsAvailable
+            };
         }
     }
 

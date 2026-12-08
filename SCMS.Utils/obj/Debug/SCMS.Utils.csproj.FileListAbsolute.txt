@@ -72,3 +72,17 @@ C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Utils\bi
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Utils\obj\Debug\SCMS.Utils.csprojResolveAssemblyReference.cache
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Utils\obj\Debug\SCMS.Utils.dll
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Utils\obj\Debug\SCMS.Utils.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Utils.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Utils.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Model.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Resource.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\EntityFramework.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Model.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Model.dll.config
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\SCMS.Resource.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\bin\Debug\EntityFramework.xml
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\obj\Debug\SCMS.Utils.csproj.AssemblyReference.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\obj\Debug\SCMS.Utils.csproj.CoreCompileInputs.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\obj\Debug\SCMS.Utils.csproj.Up2Date
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\obj\Debug\SCMS.Utils.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Utils\obj\Debug\SCMS.Utils.pdb

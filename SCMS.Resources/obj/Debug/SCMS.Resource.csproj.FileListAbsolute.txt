@@ -7,3 +7,13 @@ C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Resource
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Resources\obj\Debug\SCMS.Resource.csproj.GenerateResource.Cache
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Resources\obj\Debug\SCMS.Resource.dll
 C:\Users\morgan\Documents\Visual Studio 2015\Projects\VTL\SCMS-DRC\SCMS.Resources\obj\Debug\SCMS.Resource.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\bin\Debug\SCMS.Resource.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\bin\Debug\SCMS.Resource.pdb
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.csproj.AssemblyReference.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.Resources-frank.resources
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.Resources-morgan.resources
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.Resources.resources
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.csproj.GenerateResource.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.csproj.CoreCompileInputs.cache
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.dll
+E:\Users\morgan.kamoga\Documents\Visual Studio 2022\Projects\SCMS\SCMS.Resources\obj\Debug\SCMS.Resource.pdb

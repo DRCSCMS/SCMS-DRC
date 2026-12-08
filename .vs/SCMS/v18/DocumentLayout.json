@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B792094-00EE-4695-B181-550CC8213416}|UI\\SCMS.UI.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\ui\\controllers\\orderrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B792094-00EE-4695-B181-550CC8213416}|UI\\SCMS.UI.csproj|solutionrelative:ui\\controllers\\orderrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\corebusinesslogic\\notificationsmanager\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|solutionrelative:corebusinesslogic\\notificationsmanager\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B792094-00EE-4695-B181-550CC8213416}|UI\\SCMS.UI.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\ui\\controllers\\passwordresetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B792094-00EE-4695-B181-550CC8213416}|UI\\SCMS.UI.csproj|solutionrelative:ui\\controllers\\passwordresetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\corebusinesslogic\\users\\userssystemuserservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|solutionrelative:corebusinesslogic\\users\\userssystemuserservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\corebusinesslogic\\users\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|solutionrelative:corebusinesslogic\\users\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B792094-00EE-4695-B181-550CC8213416}|UI\\SCMS.UI.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B792094-00EE-4695-B181-550CC8213416}|UI\\SCMS.UI.csproj|solutionrelative:ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{115A8BB2-CEE4-4F8F-B171-B3EB668DC95A}|SCMS.Model\\SCMS.Model.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\scms.model\\partial classes\\scmsentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{115A8BB2-CEE4-4F8F-B171-B3EB668DC95A}|SCMS.Model\\SCMS.Model.csproj|solutionrelative:scms.model\\partial classes\\scmsentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\corebusinesslogic\\security\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|solutionrelative:corebusinesslogic\\security\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\corebusinesslogic\\security\\providers\\scmsroleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|solutionrelative:corebusinesslogic\\security\\providers\\scmsroleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|e:\\users\\morgan.kamoga\\documents\\visual studio 2022\\projects\\scms\\corebusinesslogic\\people\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EF0B29-83BA-4400-B797-F32BB092C938}|CoreBusinessLogic\\SCMS.CoreBusinessLogic.csproj|solutionrelative:corebusinesslogic\\people\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\NotificationsManager\\NotificationService.cs",
+              "RelativeDocumentMoniker": "CoreBusinessLogic\\NotificationsManager\\NotificationService.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\NotificationsManager\\NotificationService.cs",
+              "RelativeToolTip": "CoreBusinessLogic\\NotificationsManager\\NotificationService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAWwDUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T08:19:47.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PasswordResetController.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\UI\\Controllers\\PasswordResetController.cs",
+              "RelativeDocumentMoniker": "UI\\Controllers\\PasswordResetController.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\UI\\Controllers\\PasswordResetController.cs",
+              "RelativeToolTip": "UI\\Controllers\\PasswordResetController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T08:16:34.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\UI\\Web.config",
+              "RelativeDocumentMoniker": "UI\\Web.config",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\UI\\Web.config",
+              "RelativeToolTip": "UI\\Web.config",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-08T08:06:22.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SCMSEntities.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\SCMS.Model\\Partial Classes\\SCMSEntities.cs",
+              "RelativeDocumentMoniker": "SCMS.Model\\Partial Classes\\SCMSEntities.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\SCMS.Model\\Partial Classes\\SCMSEntities.cs",
+              "RelativeToolTip": "SCMS.Model\\Partial Classes\\SCMSEntities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:57:39.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderRequestController.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\UI\\Controllers\\OrderRequestController.cs",
+              "RelativeDocumentMoniker": "UI\\Controllers\\OrderRequestController.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\UI\\Controllers\\OrderRequestController.cs",
+              "RelativeToolTip": "UI\\Controllers\\OrderRequestController.cs",
+              "ViewState": "AgIAADwBAAAAAAAAAAAWwEYBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:23:21.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersSystemUserService.cs.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Users\\UsersSystemUserService.cs.cs",
+              "RelativeDocumentMoniker": "CoreBusinessLogic\\Users\\UsersSystemUserService.cs.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Users\\UsersSystemUserService.cs.cs",
+              "RelativeToolTip": "CoreBusinessLogic\\Users\\UsersSystemUserService.cs.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwD4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:56:02.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChangePasswordRequest.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Users\\ChangePasswordRequest.cs",
+              "RelativeDocumentMoniker": "CoreBusinessLogic\\Users\\ChangePasswordRequest.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Users\\ChangePasswordRequest.cs",
+              "RelativeToolTip": "CoreBusinessLogic\\Users\\ChangePasswordRequest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:53:52.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Security\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "CoreBusinessLogic\\Security\\AuthenticationService.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Security\\AuthenticationService.cs",
+              "RelativeToolTip": "CoreBusinessLogic\\Security\\AuthenticationService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwE4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:49:14.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SCMSRoleProvider.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Security\\Providers\\SCMSRoleProvider.cs",
+              "RelativeDocumentMoniker": "CoreBusinessLogic\\Security\\Providers\\SCMSRoleProvider.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\Security\\Providers\\SCMSRoleProvider.cs",
+              "RelativeToolTip": "CoreBusinessLogic\\Security\\Providers\\SCMSRoleProvider.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:48:07.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PersonService.cs",
+              "DocumentMoniker": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\People\\PersonService.cs",
+              "RelativeDocumentMoniker": "CoreBusinessLogic\\People\\PersonService.cs",
+              "ToolTip": "E:\\Users\\morgan.kamoga\\Documents\\Visual Studio 2022\\Projects\\SCMS\\CoreBusinessLogic\\People\\PersonService.cs",
+              "RelativeToolTip": "CoreBusinessLogic\\People\\PersonService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T07:47:24.208Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

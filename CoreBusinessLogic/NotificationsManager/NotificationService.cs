@@ -1,15 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Net;
-using System.Security.Cryptography.X509Certificates;
-using System.Net.Security;
-using System.Net.Mail;
-using System.Threading.Tasks;
+﻿using SCMS.CoreBusinessLogic._ExchangeRate;
 using SCMS.Model;
-using SCMS.CoreBusinessLogic._ExchangeRate;
+using System;
+using System.Collections.Generic;
 using System.Data.Entity.Infrastructure;
+using System.Linq;
+using System.Net;
+using System.Net.Mail;
+using System.Net.Security;
+using System.Security.Cryptography.X509Certificates;
+using System.Threading.Tasks;
 
 namespace SCMS.CoreBusinessLogic.NotificationsManager
 {
@@ -36,16 +35,16 @@ namespace SCMS.CoreBusinessLogic.NotificationsManager
         {
             try
             {
-                ServicePointManager.ServerCertificateValidationCallback += delegate(object sender, X509Certificate certificate, X509Chain chain, SslPolicyErrors sslPolicyErrors) { return true; };
+                ServicePointManager.ServerCertificateValidationCallback += delegate (object sender, X509Certificate certificate, X509Chain chain, SslPolicyErrors sslPolicyErrors) { return true; };
                 MailMessage msg = new MailMessage();
                 msg.To.Add(ToAddress.Trim());
-                msg.From = new MailAddress("logistics.dev@gmail.com", "SCMS");
+                msg.From = new MailAddress("logisticsscms@gmail.com", "SCMS");
                 msg.Subject = subject;
                 msg.IsBodyHtml = isHtml;
                 msg.Body = msgBody.Trim();
                 SmtpClient clent = new SmtpClient("smtp.gmail.com", 587);//smtp.gmail.com
                 //clent.Port = 587;
-                clent.Credentials = new System.Net.NetworkCredential("logistics.dev@gmail.com", "logistics.dev");
+                clent.Credentials = new System.Net.NetworkCredential("logisticsscms@gmail.com", "rnmx zwec gyhx daom");
                 clent.EnableSsl = true;
                 clent.Send(msg);
             }
@@ -120,7 +119,7 @@ namespace SCMS.CoreBusinessLogic.NotificationsManager
             Approver approver = null;
             List<ProjectBLCount> projects;
             switch (documentCode)
-            { 
+            {
                 case NotificationHelper.orCode:
                     approver = GetOrderRequestApprover(documentId, actionType);
                     SendOrderRequestNotification(documentId, actionType, approver);
@@ -436,7 +435,7 @@ namespace SCMS.CoreBusinessLogic.NotificationsManager
                 }
                 approvers = context.Approvers.Where(a => a.ProjectDonorId == null && a.CountryProgrammeId == (Guid)or.CountryProgrammeId && a.ActivityCode == NotificationHelper.orCode
                     && a.ActionType == actionType && a.FinanceLimit.Limit == 0).ToList();
-                if (approvers != null && approvers.Count>0)
+                if (approvers != null && approvers.Count > 0)
                 {
                     if (!userId.HasValue)
                     {
@@ -679,7 +678,7 @@ namespace SCMS.CoreBusinessLogic.NotificationsManager
                         {
                             if (app.UserId == userId.Value || app.AssistantId == userId.Value)
                                 return app;
-                        } 
+                        }
                         return null;
                     }
                 }
@@ -716,7 +715,7 @@ namespace SCMS.CoreBusinessLogic.NotificationsManager
                         {
                             if (app.UserId == userId.Value || app.AssistantId == userId.Value)
                                 return app;
-                        } 
+                        }
                         return null;
                     }
                 }
@@ -827,7 +826,7 @@ namespace SCMS.CoreBusinessLogic.NotificationsManager
                         {
                             if (app.UserId == userId.Value || app.AssistantId == userId.Value)
                                 return app;
-                        } 
+                        }
                         return null;
                     }
                 }

@@ -15,7 +15,7 @@ namespace SCMS.UI.Models
         [Required]
         public string Password { get; set; }
         [Required]
-        [Compare("Password")]
+        [System.ComponentModel.DataAnnotations.Compare("Password")]
         public string ConfirmPassword { get; set; }
 
         public bool IsValid { get; set; }
